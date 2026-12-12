@@ -15,7 +15,6 @@ public class Q6_find_second_largest {
                 second_max = nums[i];
             }
         }
-
         System.out.println(max);
         System.out.println(second_max);
     }
